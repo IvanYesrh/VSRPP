@@ -1,0 +1,42 @@
+[
+  {
+    "Login": "ersh.i",
+    "Password": "password",
+    "FullName": "Ерш Иван Юрьевич",
+    "BirthDate": "2007-01-18T00:00:00",
+    "Gender": "Мужской",
+    "Faculty": "ИФ",
+    "Email": "yorsh.vanya2007@gmail.com",
+    "Subscribe": true
+  },
+  {
+    "Login": "User2",
+    "Password": "123456",
+    "FullName": "Иванова Мария Григорьевна",
+    "BirthDate": "2006-03-30T00:00:00",
+    "Gender": "Женский",
+    "Faculty": "ФЭиФ",
+    "Email": "",
+    "Subscribe": false
+  },
+  {
+    "Login": "YershIvan",
+    "Password": "123456789",
+    "FullName": "Ерш Иван Юрьевич",
+    "BirthDate": "2007-01-18T00:00:00",
+    "Gender": "Мужской",
+    "Faculty": "ИФ",
+    "Email": "",
+    "Subscribe": false
+  },
+  {
+    "Login": "Ersh",
+    "Password": "123456789",
+    "FullName": "рш Иван",
+    "BirthDate": "2005-01-01T00:00:00",
+    "Gender": "Мужской",
+    "Faculty": "ИФ",
+    "Email": "",
+    "Subscribe": false
+  }
+]
